@@ -1,6 +1,6 @@
 <template>
     <div>
-        <div v-if="!pending && members !== null">
+        <div v-if="!pending && members != null">
             <div class="flex flex-col justify-between items-center w-full mb-5 md:flex-row">
                 <h2 class="text-3xl font-bold mr-5">Sitzplan</h2>
                 <p><span class="badge badge-accent">{{ satisfiedUsers.length }}/{{ allUsers.length
@@ -108,7 +108,7 @@ const parseStructure = async (rawStructure: string) => {
 };
 
 const getPlan = (structure: Structure) => {
-    if (members === null) {
+    if (members == null) {
         return;
     }
     const date: string = new Date().toLocaleDateString("de-DE");

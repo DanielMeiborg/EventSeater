@@ -1,6 +1,6 @@
 <template>
     <div>
-        <div v-if="dataPending || data === null"></div>
+        <div v-if="dataPending || data == null"></div>
         <div v-else>
             <div v-if="authenticated === false" class="alert alert-error">Sie sind nicht Mitglied dieser Organisation</div>
             <div v-else class="flex flex-col items-center w-full max-w-prose">
