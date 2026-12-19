@@ -32,9 +32,9 @@
     "@vueuse/nuxt": "^15.1.0",
     "daisyui": "^4.12.24",
     "file-saver": "^2.0.5",
-    "firebase": "^10.4.0",
-    "firebase-admin": "^11.10.1",
-    "firebase-tools": "^12.7.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^13.10.0",
+    "firebase-tools": "^16.0.1",
     "lodash": "^4.17.21",
     "nuxt-vuefire": "^1.2.0",
     "vuefire": "^3.3.0"
